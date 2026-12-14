@@ -1,0 +1,5 @@
+interface:
+  display_name: "项目台账管理"
+  short_description: "维护 fuwu 项目台账、API 文档和版本记录，保留验证证据"
+  default_prompt: "使用 $project-ledger 维护当前仓库的项目台账。"
+  brand_color: "#2563EB"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mtproxy Node Repair"
+  short_description: "Inspect and repair MTProxy service conflicts safely"

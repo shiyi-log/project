@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地 Sub2API 登录"
+  short_description: "打开本机 Sub2API 原站，核对管理员身份并验证登录后的后台访问"
+  default_prompt: "用 $sub2api-local-login 登录本机 Sub2API 并验证管理员身份。"

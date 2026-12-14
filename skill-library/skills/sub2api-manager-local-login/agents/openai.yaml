@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地 Sub2API 管理台登录"
+  short_description: "登录本机多站点管理台，验证管理员会话与站点页面访问"
+  default_prompt: "用 $sub2api-manager-local-login 登录本地 Sub2API 管理台并验证站点页面。"

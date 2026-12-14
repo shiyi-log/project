@@ -1,0 +1,4 @@
+interface:
+  display_name: "CC Switch 项目维护"
+  short_description: "在 CC Switch 的 Django 项目中定位业务入口、修改逻辑并验证行为"
+  default_prompt: "请使用 $cc-switch-project 梳理这个项目的相关请求路径并验证一次改动的影响。"
